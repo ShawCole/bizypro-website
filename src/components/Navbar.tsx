@@ -30,7 +30,7 @@ const Navbar = () => {
     }`}>
       <div className="container mx-auto px-4 flex justify-between items-center">
         <a href="#" className="flex items-center">
-          <span className="text-xl font-bold gradient-text">NEXUS GTM</span>
+          <span className="text-xl font-bold gradient-text">BizyPro.co</span>
         </a>
         
         <div className="hidden md:flex items-center space-x-8">

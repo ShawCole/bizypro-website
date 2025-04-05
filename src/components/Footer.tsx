@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { Linkedin, Twitter, Facebook, Instagram, Mail, Phone } from 'lucide-react';
 
@@ -9,7 +8,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
           <div>
             <a href="#" className="flex items-center mb-4">
-              <span className="text-xl font-bold gradient-text">NEXUS GTM</span>
+              <span className="text-xl font-bold gradient-text">BizyPro.co</span>
             </a>
             <p className="text-gray-300 mb-4">
               AI-powered go-to-market solutions for B2B companies.
@@ -76,7 +75,7 @@ const Footer = () => {
         
         <div className="border-t border-white/10 pt-8 text-center md:flex md:justify-between md:text-left">
           <p className="text-gray-400">
-            &copy; {new Date().getFullYear()} Nexus GTM. All rights reserved.
+            &copy; {new Date().getFullYear()} BizyPro.co. All rights reserved.
           </p>
           <div className="mt-4 md:mt-0 space-x-4">
             <a href="#" className="text-gray-400 hover:text-brand-green transition-colors">Privacy Policy</a>

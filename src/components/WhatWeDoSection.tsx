@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { Database, PenLine, Robot } from 'lucide-react';
+import { Database, PenLine, Bot } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
 const steps = [
@@ -15,7 +15,7 @@ const steps = [
     description: "Omnichannel media buying strategies across Meta, Google, LinkedIn, YouTube, and more with AI-powered ad creative and digital asset generation tailored to your brand."
   },
   {
-    icon: <Robot className="h-12 w-12 text-brand-green" />,
+    icon: <Bot className="h-12 w-12 text-brand-green" />,
     title: "AI",
     description: "Voice AI follow-up for lead nurturing and qualification, ensuring no opportunity slips through the cracks, with continuous analysis and optimization of campaign performance."
   }

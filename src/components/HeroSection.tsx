@@ -10,7 +10,7 @@ const HeroSection = () => {
         <div className="max-w-5xl mx-auto">
           <div className="animate-fade-in opacity-0" style={{ animationDelay: '0.2s', animationFillMode: 'forwards' }}>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
-              Multi-Channel. Multi-Touch. <span className="gradient-text">Done Easy.</span> Done for You.
+              Multi-Channel. Multi-Touch. <span className="gradient-text">Done for You.</span> Done for You.
             </h1>
             <div className="h-1 w-24 bg-brand-green mb-10"></div>
           </div>

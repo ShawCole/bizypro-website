@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { LinkedIn, Twitter, Facebook, Instagram, Mail, Phone } from 'lucide-react';
+import { Linkedin, Twitter, Facebook, Instagram, Mail, Phone } from 'lucide-react';
 
 const Footer = () => {
   return (
@@ -16,7 +16,7 @@ const Footer = () => {
             </p>
             <div className="flex space-x-4">
               <a href="#" className="text-gray-300 hover:text-brand-green transition-colors">
-                <LinkedIn size={20} />
+                <Linkedin size={20} />
               </a>
               <a href="#" className="text-gray-300 hover:text-brand-green transition-colors">
                 <Twitter size={20} />

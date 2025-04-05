@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { Database, Paintbrush, Rocket, Phone, BarChart3 } from 'lucide-react';
+import { Database, PenLine, Robot } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
 const steps = [
@@ -10,24 +10,14 @@ const steps = [
     description: "Our intent-based lead lists are sourced via Data-as-a-Service, identifying prospects actively searching for solutions like yours."
   },
   {
-    icon: <Paintbrush className="h-12 w-12 text-brand-green" />,
-    title: "Creative",
-    description: "AI-powered ad creative and digital asset generation tailored to your brand and optimized for each channel."
+    icon: <PenLine className="h-12 w-12 text-brand-green" />,
+    title: "Ads",
+    description: "Omnichannel media buying strategies across Meta, Google, LinkedIn, YouTube, and more with AI-powered ad creative and digital asset generation tailored to your brand."
   },
   {
-    icon: <Rocket className="h-12 w-12 text-brand-green" />,
-    title: "Deployment",
-    description: "Omnichannel media buying strategies across Meta, Google, LinkedIn, YouTube, and more to maximize reach and conversions."
-  },
-  {
-    icon: <Phone className="h-12 w-12 text-brand-green" />,
-    title: "AI Follow-Up",
-    description: "Voice AI follow-up for lead nurturing and qualification, ensuring no opportunity slips through the cracks."
-  },
-  {
-    icon: <BarChart3 className="h-12 w-12 text-brand-green" />,
-    title: "Optimization",
-    description: "Continuous analysis and optimization of campaign performance to ensure maximum ROI and conversion rates."
+    icon: <Robot className="h-12 w-12 text-brand-green" />,
+    title: "AI",
+    description: "Voice AI follow-up for lead nurturing and qualification, ensuring no opportunity slips through the cracks, with continuous analysis and optimization of campaign performance."
   }
 ];
 
@@ -39,12 +29,12 @@ const WhatWeDoSection = () => {
           <h2 className="text-3xl md:text-5xl font-bold mb-4">What We Do</h2>
           <div className="h-1 w-24 bg-brand-green mx-auto mb-8"></div>
           <p className="text-xl max-w-3xl mx-auto">
-            Our comprehensive 5-step approach combines data, AI, and human expertise 
+            Our comprehensive 3-step approach combines data, AI, and human expertise 
             to deliver end-to-end marketing campaigns that drive real business results.
           </p>
         </div>
         
-        <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {steps.map((step, index) => (
             <Card key={index} className="card-hover">
               <CardHeader className="pb-2">

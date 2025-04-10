@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 import { Database, PenLine, Bot, LineChart, Users, ArrowRightLeft, Mic, VolumeX } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -67,8 +66,7 @@ const WhatWeDoSection = () => {
         <div className="mt-16 text-center">
           <h3 className="text-2xl font-bold mb-6">Multi-channel, multi-touch campaign automation built to drive conversions</h3>
           <p className="text-lg mb-8 max-w-3xl mx-auto">
-            Our AI-driven platform orchestrates your entire campaign across all channels, 
-            ensuring consistent messaging and optimal timing for each touchpoint.
+            
           </p>
         </div>
       </div>

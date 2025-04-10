@@ -1,9 +1,9 @@
 
 import React, { useState } from 'react';
-import { Database, PenLine, Bot, GraphLineUp, Users, ArrowRightLeft, Mic, VolumeX } from 'lucide-react';
+import { Database, PenLine, Bot, LineChart, Users, ArrowRightLeft, Mic, VolumeX } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Tabs, TabsContent, TabsLink, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 
 const steps = [
   {
@@ -113,7 +113,7 @@ const DataSection = () => {
             Audience Demographics
           </h4>
           <div className="h-64 flex items-center justify-center bg-muted/50 rounded">
-            <GraphLineUp className="h-16 w-16 text-muted-foreground" />
+            <LineChart className="h-16 w-16 text-muted-foreground" />
             <span className="ml-2 text-muted-foreground">Demographics chart for {audiences.find(a => a.id === selectedAudience)?.name}</span>
           </div>
         </div>
@@ -124,7 +124,7 @@ const DataSection = () => {
             Conversion Metrics
           </h4>
           <div className="h-64 flex items-center justify-center bg-muted/50 rounded">
-            <GraphLineUp className="h-16 w-16 text-muted-foreground" />
+            <LineChart className="h-16 w-16 text-muted-foreground" />
             <span className="ml-2 text-muted-foreground">Conversion metrics for {audiences.find(a => a.id === selectedAudience)?.name}</span>
           </div>
         </div>

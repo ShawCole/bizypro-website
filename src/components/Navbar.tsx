@@ -1,8 +1,14 @@
 
 import React, { useState, useEffect } from 'react';
-import { Moon, Sun, Menu, X } from 'lucide-react';
+import { Moon, Sun, Menu, X, ChevronDown } from 'lucide-react';
 import { Button } from "@/components/ui/button";
 import { useTheme } from "@/hooks/use-theme";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -31,7 +37,24 @@ const Navbar = () => {
         </a>
         
         <div className={`hidden md:flex items-center space-x-8 ${isScrolled ? 'text-foreground' : 'text-white'}`}>
-          <a href="#what-we-do" className={`hover:text-brand-green transition-colors ${isScrolled ? 'text-foreground' : 'text-white'}`}>What We Do</a>
+          <DropdownMenu>
+            <DropdownMenuTrigger asChild>
+              <button className={`flex items-center hover:text-brand-green transition-colors ${isScrolled ? 'text-foreground' : 'text-white'}`}>
+                What We Do <ChevronDown className="ml-1 h-4 w-4" />
+              </button>
+            </DropdownMenuTrigger>
+            <DropdownMenuContent align="center" className="w-48 bg-background/95 backdrop-blur-sm">
+              <DropdownMenuItem asChild>
+                <a href="#what-we-do-data" className="cursor-pointer">Data</a>
+              </DropdownMenuItem>
+              <DropdownMenuItem asChild>
+                <a href="#what-we-do-ads" className="cursor-pointer">Ads</a>
+              </DropdownMenuItem>
+              <DropdownMenuItem asChild>
+                <a href="#what-we-do-ai" className="cursor-pointer">AI</a>
+              </DropdownMenuItem>
+            </DropdownMenuContent>
+          </DropdownMenu>
           <a href="#why-us" className={`hover:text-brand-green transition-colors ${isScrolled ? 'text-foreground' : 'text-white'}`}>Why Us</a>
           <a href="#results" className={`hover:text-brand-green transition-colors ${isScrolled ? 'text-foreground' : 'text-white'}`}>Results</a>
           <Button onClick={toggleTheme} variant="ghost" size="icon" className={`ml-2 ${isScrolled ? '' : 'text-white hover:text-white hover:bg-white/10'}`} aria-label="Toggle theme">
@@ -53,9 +76,24 @@ const Navbar = () => {
       {/* Mobile menu */}
       {mobileMenuOpen && <div className="md:hidden bg-background/95 backdrop-blur-md p-4 absolute top-full left-0 right-0 shadow-md animate-fade-in">
           <div className="flex flex-col space-y-4">
-            <a href="#what-we-do" className="text-foreground hover:text-brand-green transition-colors py-2" onClick={() => setMobileMenuOpen(false)}>
-              What We Do
-            </a>
+            <div className="py-2">
+              <div className="flex justify-between items-center" onClick={() => setMobileMenuOpen(false)}>
+                <a href="#what-we-do" className="text-foreground hover:text-brand-green transition-colors">
+                  What We Do
+                </a>
+              </div>
+              <div className="pl-4 mt-2 flex flex-col space-y-2">
+                <a href="#what-we-do-data" className="text-foreground hover:text-brand-green transition-colors py-1" onClick={() => setMobileMenuOpen(false)}>
+                  Data
+                </a>
+                <a href="#what-we-do-ads" className="text-foreground hover:text-brand-green transition-colors py-1" onClick={() => setMobileMenuOpen(false)}>
+                  Ads
+                </a>
+                <a href="#what-we-do-ai" className="text-foreground hover:text-brand-green transition-colors py-1" onClick={() => setMobileMenuOpen(false)}>
+                  AI
+                </a>
+              </div>
+            </div>
             <a href="#why-us" className="text-foreground hover:text-brand-green transition-colors py-2" onClick={() => setMobileMenuOpen(false)}>
               Why Us
             </a>

@@ -47,7 +47,6 @@ const CtaSection = () => {
           
           <Card className="bg-white/10 backdrop-blur-sm border-white/20">
             <CardContent className="pt-6">
-              <h3 className="text-xl font-bold mb-4">Request More Information</h3>
               <form className="space-y-4">
                 <div>
                   <Input 

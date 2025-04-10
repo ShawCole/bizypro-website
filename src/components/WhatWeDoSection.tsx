@@ -1,3 +1,4 @@
+
 import React, { useState } from 'react';
 import { Database, PenLine, Bot, LineChart, Users, ArrowRightLeft, Mic, VolumeX } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -8,17 +9,17 @@ const steps = [
   {
     icon: <Database className="h-12 w-12 text-brand-green" />,
     title: "Data",
-    description: "Our intent-based lead lists are sourced via Data-as-a-Service, identifying prospects actively searching for solutions like yours."
+    description: "Who's looking for you?"
   },
   {
     icon: <PenLine className="h-12 w-12 text-brand-green" />,
     title: "Ads",
-    description: "Omnichannel media buying strategies across Meta, Google, LinkedIn, YouTube, and more with AI-powered ad creative and digital asset generation tailored to your brand."
+    description: "What are your competitors doing?"
   },
   {
     icon: <Bot className="h-12 w-12 text-brand-green" />,
     title: "AI",
-    description: "Voice AI follow-up for lead nurturing and qualification, ensuring no opportunity slips through the cracks, with continuous analysis and optimization of campaign performance."
+    description: "Email, Text, and Call conversions the moment they reach out."
   }
 ];
 

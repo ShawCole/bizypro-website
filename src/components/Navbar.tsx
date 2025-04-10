@@ -33,21 +33,31 @@ const Navbar = () => {
           <span className="text-xl font-bold gradient-text">BizyPro.co</span>
         </a>
         
-        <div className="hidden md:flex items-center space-x-8">
-          <a href="#what-we-do" className="text-foreground hover:text-brand-green transition-colors">What We Do</a>
-          <a href="#use-cases" className="text-foreground hover:text-brand-green transition-colors">Use Cases</a>
-          <a href="#why-us" className="text-foreground hover:text-brand-green transition-colors">Why Us</a>
-          <a href="#results" className="text-foreground hover:text-brand-green transition-colors">Results</a>
+        <div className={`hidden md:flex items-center space-x-8 ${
+          isScrolled ? 'text-foreground' : 'text-white'
+        }`}>
+          <a href="#what-we-do" className={`hover:text-brand-green transition-colors ${
+            isScrolled ? 'text-foreground' : 'text-white'
+          }`}>What We Do</a>
+          <a href="#use-cases" className={`hover:text-brand-green transition-colors ${
+            isScrolled ? 'text-foreground' : 'text-white'
+          }`}>Use Cases</a>
+          <a href="#why-us" className={`hover:text-brand-green transition-colors ${
+            isScrolled ? 'text-foreground' : 'text-white'
+          }`}>Why Us</a>
+          <a href="#results" className={`hover:text-brand-green transition-colors ${
+            isScrolled ? 'text-foreground' : 'text-white'
+          }`}>Results</a>
           <Button 
             onClick={toggleTheme} 
             variant="ghost" 
             size="icon" 
-            className="ml-2"
+            className={`ml-2 ${isScrolled ? '' : 'text-white hover:text-white hover:bg-white/10'}`}
             aria-label="Toggle theme"
           >
             {theme === 'dark' ? <Sun size={20} /> : <Moon size={20} />}
           </Button>
-          <Button className="btn-primary">Book a Strategy Call</Button>
+          <Button className={`btn-primary ${isScrolled ? '' : 'bg-white text-brand-navy hover:bg-gray-100'}`}>Book a Strategy Call</Button>
         </div>
         
         <div className="flex items-center md:hidden">
